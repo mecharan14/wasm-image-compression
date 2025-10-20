@@ -1,9 +1,9 @@
 
-# 🦀 Rust + WebAssembly Image Compressor 🚀
+# Rust + WebAssembly Image Compressor
 
 This project is a web-based image compression tool that demonstrates the power of using Rust and WebAssembly for performance-intensive tasks in the browser. It provides a simple interface to upload images and compress them using a Rust-based WebAssembly module and a popular JavaScript library, and then compares the results.
 
-## ✨ Features
+## Features
 
 -   **Image Compression:** Compresses images in the browser.
 -   **WASM vs. JS Comparison:** Compares the performance of a Rust-based WebAssembly module with a JavaScript library for image compression.
@@ -12,13 +12,11 @@ This project is a web-based image compression tool that demonstrates the power o
 -   **Downloadable Results:** Allows you to download the compressed images as a zip file.
 -   **Drag and Drop:** Supports dragging and dropping images for easy upload.
 
-## 🚀 Live Demo
+## Live Demo
 
-You can check out the live demo of the application here: [Link to Live Demo]
+You can check out the live demo of the application here: [https://wasm-image-compression.netlify.app/](https://wasm-image-compression.netlify.app/)
 
-**(Note: You will need to replace `[Link to Live Demo]` with the actual link to your deployed application.)**
-
-## 🛠️ Technologies Used
+## Technologies Used
 
 -   **Rust:** The core image compression logic is written in Rust.
 -   **WebAssembly (WASM):** The Rust code is compiled to WebAssembly to run in the browser.
@@ -29,7 +27,7 @@ You can check out the live demo of the application here: [Link to Live Demo]
 -   **`browser-image-compression`:** A popular JavaScript library for image compression.
 -   **`jszip`:** A library for creating, reading and editing .zip files, with a lovely and simple API.
 
-## ⚙️ How to Build and Run from Source
+## How to Build and Run from Source
 
 To build and run this project from source, you will need to have the following installed:
 
@@ -65,10 +63,10 @@ npm run dev
 
 The application should now be running on `http://localhost:5173`.
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! If you find any issues or have suggestions for improvements, please open an issue or submit a pull request.
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
